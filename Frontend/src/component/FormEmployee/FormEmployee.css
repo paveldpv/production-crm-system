@@ -1,0 +1,76 @@
+.WrapperFormEmployee{
+   width: 50rem;
+   
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+}
+.formEmployee{
+   flex: 1 1 auto;
+   display: flex;
+   flex-direction: row; 
+   gap: 1rem;
+   
+}
+.photoEmployee{
+   display: flex;
+   gap: 1rem;
+   flex-direction: column;
+}
+.photoEmployee img{
+   width: 15rem;
+   height: 23rem;
+   position: relative;
+   border-radius: 0.5rem;
+}
+.inputEmployee{
+   display: flex;
+   flex-direction: column;
+   width: 90rem;
+   gap: 1rem;
+}
+
+
+input[type="date"]{
+   background-color: #2e7d32;
+   padding: 15px;
+   
+   font-family: "Roboto Mono",monospace;
+   color: #fedfaa;
+   font-size: 18px;
+   border: none;
+   outline: none;
+   border-radius: 5px;
+}
+::-webkit-calendar-picker-indicator{
+   background-color: #fedfaa;
+   padding: 5px;
+   cursor: pointer;
+   border-radius: 3px;
+}
+.date{
+   border-radius: 0.5rem;
+   border: #fedfaa solid 0.2rem;
+   padding: 0.5rem;
+   text-align: center;
+   display: inline-flex;
+   gap: 0.2rem;
+   flex-direction: column;
+   width: 14rem;
+}
+.photoEmployeePreview{
+   width: 15rem;
+   height: 23rem;   
+   border-radius: 0.5rem;
+   border: #fedfaa dashed 0.2rem;
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+   gap: 3rem;
+   flex-direction: column;
+}
+.removePhoto{
+   position: absolute;
+   z-index: 100;
+   left: 1rem;
+}

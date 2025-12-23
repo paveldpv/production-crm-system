@@ -1,0 +1,33 @@
+.listIcon {
+	display: flex;
+	cursor: pointer;
+}
+.red {
+	color: #c62828;
+}
+.listOrder:last-child ul {
+	font-weight: 900;
+	font-size: 15px;
+}
+
+.nameDetailInOrderList legend {
+	font-size: 0.7em;
+   font-weight: bold;
+   
+   
+}
+
+.nameDetailInOrderList{
+   animation-name: flicker;
+   animation-duration: 2s;   
+   animation-iteration-count: infinite;
+   animation-direction: alternate
+}
+@keyframes flicker {
+   from{
+      opacity: 0.5;
+   }
+   to{
+      opacity: 1;
+   }
+}

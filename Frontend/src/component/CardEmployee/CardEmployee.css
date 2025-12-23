@@ -1,0 +1,120 @@
+.NaNphotoCardEmployee {
+}
+.wrapperCardEmployee {
+	display: grid;
+	width: 20rem;
+	height: 14rem;
+	border: solid 0.3rem;
+	border-radius: 1rem;
+	grid-template-areas:
+		'title title title title'
+		'photo photo info info'
+		'photo photo info info'
+		'photo photo info info'
+		'photo photo info info'
+		'photo photo info info'
+		'photo photo info info';
+	position: relative;
+}
+.titleCardEmployee {
+	border-top-left-radius: 0.6rem;
+	border-top-right-radius: 0.6rem;
+	grid-area: title;
+	background-color: #2e7d32;
+	position: relative;
+	border-bottom: 0.2rem solid #32353b;
+}
+.titleCardEmployee div {
+	padding-top: 0.2rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	cursor: pointer;
+	padding-left: 2rem;
+}
+.titleCardEmployee .title {
+	font-size: 14px;
+	font-weight: bolder;
+}
+.infoCardEmployee {
+	grid-area: info;
+	background-color: #ffffff;
+	border-bottom-right-radius: 1rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 11.5rem;
+	width: 10rem;
+	position: relative;	
+	
+	
+}
+.photoCardEmployee {
+	background-color: #ffffff;
+	grid-area: photo;
+	height: 11.5rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	width: 10rem;
+	border-bottom-left-radius: 1rem;
+	position: relative;
+}
+.photoCardEmployee img {
+	width: 80%;
+	height: 80%;
+	position: absolute;
+	left: 10%;
+	top: 10%;
+	border-radius: 1rem;
+}
+.infoCardEmployee ul li {
+	text-decoration: underline;
+	position: relative;
+	text-overflow: ellipsis;
+	margin-left: 1.5rem;
+	white-space: nowrap;
+}
+.infoCardEmployee ul li::after {
+	position: absolute;
+	content: '';
+	width: 0.5rem;
+	height: 0.5rem;
+	border-radius: 50%;
+	background-color: #32353b;
+	right: 105%;
+	top: 25%;
+}
+.infoCardEmployee ul {
+	font-size: 12px;
+	padding-inline-start: 0px;
+	line-height: 1.5rem;
+	font-weight: 900;
+}
+
+.NaNPhoto {
+	width: 80%;
+	height: 80%;
+	margin: 0 auto;
+	margin: 0.5rem;
+	border: #32353b solid 0.1rem;
+	border-radius: 1rem;
+}
+.NaNPhoto::before,
+.NaNPhoto::after {
+	content: '';
+	position: absolute;
+	background: #32353b; /* цвет иконки как цвет текста */
+}
+.NaNPhoto::before {
+	top: 10%;
+	left: 27%;
+	width: 35%;
+	height: 35%;
+	border-radius: 100%;
+}
+.NaNPhoto::after {
+	left: 12%;
+	bottom: 20%;
+	width: 65%;
+	height: 30%;
+	border-radius: 100% 100% 0% 0%;
+}

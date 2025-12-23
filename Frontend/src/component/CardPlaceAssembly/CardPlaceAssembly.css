@@ -1,0 +1,25 @@
+.cardPlace {
+	border: 0.2rem solid #32353b;
+	margin-top: 0.9rem;
+	border-radius: 0.5rem;
+	-webkit-box-shadow: 4px 4px 8px 10px rgba(50, 53, 59, 0.2);
+	-moz-box-shadow: 4px 4px 8px 10px rgba(50, 53, 59, 0.2);
+	box-shadow: 4px 4px 8px 10px rgba(50, 53, 59, 0.2);
+	& ul{
+		margin: 1rem;
+		padding: 1rem;
+	}
+}
+.learnMore {
+	background-color: #32353b;
+	width: 4rem;
+	height: 4rem;
+	display: flex;
+	border-bottom-right-radius: 1rem;
+	align-items: center;
+	justify-content: center;
+	padding-left: 0.2rem;
+	-webkit-box-shadow: 20px 20px 8px -18px rgba(50, 53, 59, 0.2);
+	-moz-box-shadow: 20px 20px 8px -18px rgba(50, 53, 59, 0.2);
+	box-shadow: 20px 20px 8px -18px rgba(50, 53, 59, 0.2);
+}

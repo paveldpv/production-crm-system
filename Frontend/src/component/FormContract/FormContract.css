@@ -1,0 +1,17 @@
+.form{
+   position: relative;
+}
+.formLoader{
+   margin: 0;
+   position: absolute;      
+   left: 50%;
+   top: 50%;                       
+   transform: translate(0, -50%)   
+}
+.controlForm{
+   width: 320px;
+   margin-left: 10px;
+   display: flex;
+   flex-direction: column;
+   gap: 0.5rem;
+}

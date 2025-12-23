@@ -1,0 +1,74 @@
+
+.listOrder {
+   max-width: 90%;
+   display: flex;
+   justify-content: space-between;
+   font-size: 15px;   
+   align-items: baseline;   
+   
+}
+.search{
+   display: flex;
+   justify-content: space-between;
+   padding-right: 20px;
+   align-items: center;
+   
+}
+.listOrder li{
+   width: 20%;
+   text-align: center;
+   font-weight: bold;
+   font-size:15px
+}
+.head{
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+}
+.none{
+   display: none;
+}
+
+.module{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+  
+  
+}
+.module hr{
+   display: none;
+}
+.module .listOrder{
+   padding: 1rem ;
+   border: 1px solid #32353b;   
+   border-bottom-left-radius: 15px;
+   border-top-right-radius: 15px;
+   display: grid;
+   grid-template-rows: 2fr 1fr;
+   justify-items: center;
+   height: 550px;
+   
+}
+.module .listOrder li:first-child {
+  width: 60%; 
+}
+.module .listOrder li:last-child {
+   width: 60%;   
+ }
+ .module .listOrder li {
+   width: 60%; 
+   font-size: 12px;
+ }
+
+.module .listIcon {
+  margin-top: 1rem; 
+  width: 100%; 
+  padding: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: #32353b 1px solid;
+  border-bottom-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+

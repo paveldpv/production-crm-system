@@ -1,0 +1,66 @@
+.current_day {
+  background-color: #2e7d32;
+  color: antiquewhite;
+}
+.calendar_header {
+  font-size: 0.7rem;
+  margin: 0;
+  padding: 0;
+ 
+  
+}
+.calendar_header li:nth-child(1) {
+  writing-mode: vertical-lr;
+}
+
+table {
+  width: 100%;
+  
+}
+.cellTab{
+   padding: 0.5rem;
+   height: 100px;
+   display: flex;
+   flex-direction: column;
+  justify-content: space-between;
+   align-items: center;
+   border:1px solid black;
+   cursor: pointer;
+   user-select: none;
+}
+.cellTab span{
+   margin: auto;
+  display: block;
+  width: 150px;
+}
+.infoEmployeeReportCard {
+   font-size: 1rem;  
+   border:1px solid black;
+   text-overflow: ellipsis;   
+   white-space: nowrap;
+   overflow: hidden;
+   display: block;
+   padding: 0.2rem;
+   margin: 0;
+  height: 1rem;
+  cursor: pointer;
+}
+.cell_employee{
+ 
+   border:1px solid black
+}
+.previewTable{
+  background-color: #2e7d32;
+  color: #ffff;
+  transform: scale(1.01);
+  transition: 0.5s;
+}
+.previewTable button{
+  background-color: #2e7d32;
+  color: #ffff;
+}
+.weekendTableReport {
+  background: #e9a3a3;
+  color:#ffff ;
+}
+

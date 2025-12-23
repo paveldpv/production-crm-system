@@ -1,0 +1,22 @@
+.JobTitle {
+  width: 12rem;
+  height: 15rem;
+  border: 0.2rem solid #32353b;
+  border-radius: 0.5rem;
+  background-color: #fedfaa;
+  position: relative;
+  cursor: pointer;
+}
+.listJobTittle{
+   display: flex;
+   gap:1.5rem;
+  flex-wrap:wrap
+}
+.titleJobTitle{
+  display:flex;
+  flex-direction: row;
+  align-items:baseline ;
+  justify-content: space-between;
+  margin-top: -1rem;
+
+}

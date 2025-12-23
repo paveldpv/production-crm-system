@@ -1,0 +1,21 @@
+.NavPanelHistoryContract{
+   padding-top: 1rem;
+   display: flex;   
+   justify-content: space-around;
+}
+.NavPanelHistoryContract span{
+   background: #32353b;
+   color: wheat;
+   padding: 1rem;
+   border-radius: 0.5rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  cursor: pointer;
+}
+.NavPanelHistoryContract span:nth-child(2){
+   cursor: help;
+}
+.NavPanelHistoryContract .hidden{
+   opacity:0 ;
+}

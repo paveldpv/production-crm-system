@@ -1,0 +1,76 @@
+.controlPlace{
+   display: flex;
+   flex-direction: column;
+}
+.place{
+   width: 80rem;
+   height: 50rem;
+}
+.editPlace{
+   height: 40rem;
+   padding-bottom: 2rem;
+   padding-top: 1rem;
+   padding-left: 1rem;
+   padding-right: 1rem;
+   display: flex;
+   gap: 1rem;
+   
+}
+
+.constructorPlace{
+   flex-basis: 76%;
+   border:#fedfaa 0.5rem solid ;
+   border-radius: 0.5rem;
+  
+   
+}
+.paramsPlace{
+   flex-basis: 33%;
+   border:#fedfaa 0.5rem solid ;
+   border-radius: 0.5rem;
+   text-align: center;
+   padding-top: 2rem;
+   font-family:Comfortaa;
+   display: flex;
+   flex-direction: column;
+   gap: 2rem;
+   
+}
+.paramsPlace div div {
+   display: flex;   
+   justify-content: center;
+   
+}
+.optionsPlacesParams hr{  
+   width:100%
+}
+.optionsPlacesParams{
+   display: flex;
+  flex-direction: column;
+  margin-left: 1rem;
+  margin-right: 1rem;
+ 
+}
+.optionsPlacesParams div{
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 0.11rem;
+}
+
+.paramsPlace span{
+   font-size: 22px;
+   font-weight: 600;
+}
+.calcButton{
+   font-size: 2rem;
+   width: 100%;
+   height: 100%;
+   flex-basis: 25%;
+   margin-left: 1rem;
+   margin-right: 1rem;
+   background-color: #fedfaa;
+   cursor: pointer;
+   border-radius: 0.2rem;
+   
+   
+}

@@ -1,0 +1,33 @@
+.delivery{
+   text-align: center;
+   
+}
+.delivery.phone{
+   color: #28C628;
+}
+.alert{
+   color: rgb(198, 40, 40);
+}
+/* .delivery:hover{
+   transform: scale(1.1);
+   position: absolute;   
+   padding: 10px  ;
+   top: 50%;      
+   left: 30%;                   
+   
+} */
+.statusCarrier{
+ position: relative;
+}
+.statusCarrier::after{
+   content: "статус";
+   color: #28C628;
+   border: #28C628 solid 1px;
+   border-radius: 3px;
+   font-size: 12px;
+   position: absolute;
+   z-index: 100;
+   left: 85%;
+   top: -1%;
+   padding: 3px;
+}

@@ -1,0 +1,48 @@
+.elements{
+   margin-top: 15px;
+   border-bottom: 2px dashed #fedfaa;
+   padding-bottom: 10px;
+   
+}
+.totalPrcie{
+   margin-top: 15px;
+   font-size: 30px;
+   font-weight: bold ;
+   
+}
+.totalPrcie span:first-child{
+   padding-right: 50px;
+}
+.coming{
+   color: #dac2d3;
+}
+.hiddenButton{
+   display: flex;
+   justify-content: center;
+   align-items: baseline;
+   
+
+}
+.hiddenButton button{
+   padding: 0.5rem 2rem;
+   font-size: 18px;
+   background-color:#fedfaa ;
+   cursor: pointer;
+   border-radius: 0.5rem;
+   border: none;
+   position: relative;
+}
+.hiddenButton hr{
+  rotate: 180deg;
+  width: 80%;
+  margin-left: 4rem;
+  margin-right: 4rem;
+}
+/* .hiddenButton button::after{
+   position: absolute;
+   z-index: 3;
+   content: ' ';
+   width: 33%;
+   height: 3px;
+   background-color:#fedfaa ;
+} */

@@ -1,0 +1,60 @@
+.wrapperPlace{
+   width: 20rem;
+   height:22rem;
+   border-radius: 1rem;
+   border: 0.5rem #32353b solid;
+   background-color: #fedfaa;
+   position: relative;   
+   transition-duration: 1s;
+   display: flex;
+   flex-direction: column;
+   
+}
+.wrapperPlace .title{
+   text-overflow: ellipsis;
+   overflow: hidden;
+   display:-webkit-box;
+   -webkit-line-clamp: 4;
+   -webkit-box-orient: vertical;
+   height:2rem;color: #32353b;
+   
+}
+.smallTitle {
+   font-size: 16px;
+}
+.wrapperPlace:hover:not(:nth-child(1)){
+   -webkit-transform: scale(1.1);
+   -ms-transform: scale(1.1);
+   transform: scale(1.1);
+   
+}
+.addNew{
+   cursor: pointer;   
+}
+.addNew::after{
+   content:"";
+   width: 60%;
+   height: 6%;
+   background-color: #32353b;
+   display: block;
+   position: absolute;
+   top: 47%;
+   right:20%;
+   border-radius:0.5rem;
+}
+.addNew::before{
+   content:"";
+   width: 6%;
+   height: 60%;
+   background-color: #32353b;
+   display: block;
+   position: absolute;
+   top: 20%;
+   right:47%;
+   border-radius:0.5rem;
+}
+.listPlaces{
+   display: flex;
+   gap: 1rem;
+   flex-wrap: wrap;
+}

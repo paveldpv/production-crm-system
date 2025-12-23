@@ -1,0 +1,247 @@
+.dateContract {
+  display: flex;
+  justify-content: space-around;
+}
+/* .dateContract :nth-child(2) input[type="date"]{
+  background-color: gray;
+} */
+
+.dateContract .dateInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.wrapperDateContract :not(legend) {
+  font-size: 12px;
+  text-align: center;
+}
+.generalInfo {
+  min-width: 30rem;
+}
+.startWorkInBuyer {
+  width: 53rem;
+}
+.wrapperStartWorkInBuyer {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  padding-right: 1rem;
+}
+.wrapperStartWorkInBuyer :nth-child(1) {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.2rem;
+}
+.wrapperStartWorkInBuyer :nth-child(2) {
+  display: flex;
+  gap: 1rem;
+}
+
+.startWorkInBuyer div {
+  display: flex;
+}
+.generalInfo :not(legend) {
+  font-size: 12px;
+}
+.generalInfo .containerGeneralInfoOdd {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-around;
+  padding-top: 0.2rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.generalInfo .containerGeneralInfoOdd div{
+  display: flex;
+  flex-direction: column;  
+  text-align: center;
+}
+.generalInfo .containerGeneralInfo div{
+    display: flex;
+    justify-content: space-between;
+    margin-top:  0.1rem;
+    align-items: baseline;
+
+}
+
+
+.generalInfo .containerGeneralInfo div span{
+  text-align: center;
+}
+fieldset {
+  border-radius: 0.5rem;
+}
+.paymentInfo {
+  max-width: 32rem;
+  display: flex;
+  justify-content: space-around;
+}
+.paymentInfo :not(legend) {
+  font-size: 12px;
+}
+.formContract {
+  max-height: 70rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr) 0fr;
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  transition: all 2000ms;
+}
+.titlePreviewAssembly {
+  grid-area: 1 / 1 / 2 / 2;
+}
+.titleInfo {
+  grid-area: 1 / 2 / 2 / 3;
+}
+.FormTabs {
+  color: #fedfaa;
+  grid-area: 2 / 1 / 3 / 3;
+}
+.controlPlace {
+  grid-area: 3 / 1 / 4 / 3;
+}
+.tabsContent {
+  overflow: auto;
+  max-height: 20rem;
+}
+.WindowsModal.form {
+  width: 900px;
+}
+.FormTabs .Tabs {
+  margin-top: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+.tabsContent .oneTab {
+  /* display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap; */
+}
+.analysisContract {
+  margin-top: 1rem;
+  display: block;
+  width: 55rem;
+  height: 2rem;
+  border: #fedfaa 2px dashed;
+  border-radius: 1rem;
+  text-align: center;
+  padding-top: 1rem;
+}
+.inputDocuments {
+  width: 25%;
+  border: #fedfaa 2px dashed;
+  border-radius: 1rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+.wrapperDocuments {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.contentDocuments {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.buttonForm {
+  width: 1rem;
+  height: 1rem;
+  font-size: 20px;
+}
+.twoTab fieldset {
+  min-height: 4rem;
+}
+.wrapperSparePath {
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+}
+.sparePathInfo {
+  /* display: flex;
+  justify-content: space-around;
+  align-items: center; */
+  display: grid;
+  grid-template-columns: 2fr 1fr 0.5fr;
+  grid-template-rows: 1fr;
+  grid-column-gap: 0px;
+  gap: 1rem;
+  grid-row-gap: 0px;
+}
+.sparePathInfo div:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.threeTab fieldset div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+.contentPerformerStaff {
+  border: #fedfaa 1px solid;
+  border-radius: 0.2rem;
+  display: flex;
+  align-items: center;
+  padding: 0.2rem;
+}
+
+.contentTechnicalSpecification {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr;
+  grid-column-gap: 30px;
+  grid-row-gap: 0px;
+  border-bottom: #32353b dashed 2px;
+  margin-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-top: 0.5rem;
+}
+.contentRequisite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.FormChangeColors {
+  display: flex;
+  gap: 1rem;
+}
+.FormLayoutMachine {
+  width: 50%;
+}
+.FieldsChangeColor {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.FieldsChangeColor li {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  font-size: 13px;
+  align-items: center;
+}
+.FormChangeColors {
+  padding-top: 0;
+}
+.previewParams {
+  height: 50rem;
+  overflow-y: scroll;
+  width: 70rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-right: 2rem;
+}
+.previewParams li {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  border-bottom: #fedfaa dashed 1px;
+}

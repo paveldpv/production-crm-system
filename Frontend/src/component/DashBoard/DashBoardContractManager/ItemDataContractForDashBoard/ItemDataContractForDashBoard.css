@@ -1,0 +1,39 @@
+.itemDataContractForDashBoard {
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid;
+  border-radius: 0.2rem;
+  cursor: pointer;
+
+  & .dateContractFroDashBoard {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    border-top: solid 1px;
+    font-weight: bold;
+    & .material-icons {
+      animation: rotate 6s linear infinite;
+    }
+  }
+
+  & .infoContractDashBoard {
+    display: flex;
+    font-size: 0.8rem;
+    justify-content: space-between;
+    text-overflow: clip;
+  }
+}
+.alertContract {
+  border: 2px #d32f2f solid;
+  color: #d32f2f;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

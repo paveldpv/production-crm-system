@@ -1,0 +1,73 @@
+h3 {
+  text-align: center;
+}
+
+.prevDataOrderSelectDetail {
+  max-height: 500px;
+  position: relative;
+  
+}
+.prevDataOrderSelectDetail::before{
+   /* content: " ";
+   display: block;
+   width: 100%;
+   height: 0.2rem;
+   position: absolute;
+   border-bottom: #fedfaa 2px dotted;
+   top: 90%; */
+}
+.prevDataOrderSelectDetail p {
+  text-align: center;
+  background: linear-gradient(to right, transparent, transparent), linear-gradient(to right, #ff0000, #fff200, #1e9600);
+  background-size: 0 3px, 100% 3px;
+  background-position: 100% 70%, 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 400ms;
+  cursor: help;
+}
+
+.listDataPrevOrders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  overflow: auto;
+  height: 0.5rem;
+  
+  padding: 0;
+  transition: all 1s;
+}
+
+.expand {
+  height: 150px;
+}
+.expand::before{
+   content: " ";
+   display: block;
+   width: 100%;
+   height: 0.2rem;
+   position: absolute;
+   border-bottom: #fedfaa 2px dotted;
+   top: 90%;
+   
+}
+
+.cardPrevOrder {
+  padding: 0.5rem;
+  width: 25%;
+  height: 90px;
+  border: #fedfaa 0.1rem solid;
+  border-radius: 0.5rem;
+  margin: 0.5rem;
+  list-style: none;
+  font-size: 0.7rem;
+  cursor: help;
+}
+.cardPrevOrder ul {
+  list-style: none;
+  padding: 0;
+}
+.prevDataItem li {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

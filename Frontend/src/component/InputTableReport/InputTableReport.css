@@ -1,0 +1,36 @@
+.inputTableReport button{
+   border:0;
+   font-size: 1.2rem;
+   background-color: #32353b;
+   padding: 0.3rem;
+   width: 5rem;
+   border:#fedfaa 0.1rem solid;
+   border-radius: 0.5rem;
+   color: #fedfaa;
+
+
+}
+.inputTableReport button:hover{
+   cursor: pointer;
+   border:#2e7d32 0.1rem solid;
+   border-radius: 0.2rem;
+   transform: scale(1.1);
+   transition: 0.2s;
+   color: #2e7d32;
+}
+.inputTableReport{
+   width: 36rem;
+
+}
+.amountHoursWorking{
+   height: 20rem;
+   display: flex;
+   gap: 1rem;
+   flex-wrap: wrap;   
+}
+.infoInputTableReport{
+   display: flex;
+   justify-content: space-around;
+   font-size: 1.2rem;   
+   text-transform: capitalize;
+}

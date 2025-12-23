@@ -1,0 +1,8 @@
+.previewPlace{
+   border: 0.1rem solid #32353b;
+  
+   margin: 0.2rem;
+   border-radius: 0.1rem;
+   overflow: hidden;
+   height: 100%;
+}

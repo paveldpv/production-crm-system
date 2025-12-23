@@ -1,0 +1,37 @@
+.listPrice {
+  /* width: 100%; */
+  display: grid;
+  grid-template-columns: 5% 25% 25% 35% 5%;
+
+  text-align: center;
+}
+.listPrice li {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 5px;
+}
+.editionPrice {
+  justify-content: center;
+  display: grid;
+  grid-template: 1fr / repeat;
+  grid-auto-columns: 50px;
+  grid-auto-flow: column;
+}
+
+.notSrc {
+  cursor: not-allowed;
+}
+.payments{
+   display: flex;   
+   align-items: baseline;
+   
+   
+}
+.payments ul{
+   display: flex;
+   width: 50%;
+}
+.elements li p{
+  font-size: 12px;
+  color: gray;
+}

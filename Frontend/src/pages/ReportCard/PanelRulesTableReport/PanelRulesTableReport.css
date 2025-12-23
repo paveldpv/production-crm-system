@@ -1,0 +1,6 @@
+.PanelRulesReport{
+   display: flex;
+   justify-content: space-around;
+   gap: 2rem;
+   margin-top: 1rem;
+}

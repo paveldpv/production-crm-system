@@ -1,0 +1,16 @@
+.listPrice.title{
+   margin: 0;
+   vertical-align: baseline;
+   font-weight: 500;
+   font-size: 20px;
+   
+}
+.ListMachine{
+   margin-top: 1rem;
+   display: flex;
+   flex-direction: column;
+   gap: 0.5rem;
+   border: solid #fedfaa 2px;
+   border-radius: 5px;
+  
+}

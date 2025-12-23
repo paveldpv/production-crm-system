@@ -1,0 +1,88 @@
+.box{
+   margin: 35px;
+   font-size: 20px;
+   padding-left: 40px;
+  
+  
+}
+.box a {
+   color: #32353b;
+   font-size: 20px;
+   line-height: 45px;   
+}
+.box ul {
+   /* width: 100%;    */
+}
+.box li {
+   list-style-type: none;
+}
+.material-icons{
+   vertical-align: middle;
+   margin-right: 15px;
+   font-size: 35px;
+   
+}
+.outlinenav{
+   display: flex;
+   justify-content:space-between;
+   margin-top: 25px;
+}
+.outlinenav div{
+   display: flex;
+   justify-content: center;
+   gap: 1rem;
+}
+.moreTen{
+   list-style-position: inside;
+   -webkit-column-count: 2; 
+   column-count: 2;
+}
+.icon{
+   margin-right: 10px;
+   position: relative;
+   top: 10px;
+}
+.search {
+   & .navPanel{
+      font-size: 0.7rem;
+      padding-top: 0.5rem;
+      display: flex;
+      gap: 0.5rem;
+      cursor: pointer;
+      
+   }
+   & .navPanel li{
+      text-decoration: none;
+      background-image: linear-gradient(#32353b, #32353b);
+      background-position: 0% 100%;
+      background-repeat: no-repeat;
+      background-size: 0% 2px;
+      transition: background-size .3s;
+   }
+   
+    & a{
+      font-size: 0.7rem;
+      line-height: 0.7rem;
+    }
+   & .navPanel li:hover{
+      background-size: 100% 2px;
+      
+   }
+   & .endElementNav{
+      background-color:#d32f2f;
+      color: aliceblue;
+      padding: 0.1rem;
+      border-radius: 0.2rem;
+      cursor: default;
+   }
+
+}
+
+
+.prevPageExplorer{
+   background-color: #32353b;
+   color: #fedfaa;
+   padding: 0.7rem;
+   border-radius: 0.4rem;
+   cursor: pointer;
+}

@@ -1,0 +1,22 @@
+.wrapperJobTitle {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  
+}
+.controlPanel {
+  display: flex;
+  justify-content: space-between;
+  padding:0.2rem;
+  align-items: center;
+  padding-left: 0.5rem;
+  
+}
+.formJobTitle {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.2rem;
+ 
+}

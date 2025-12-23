@@ -1,0 +1,17 @@
+.activeCell {
+  background-color: #ffff;
+  border: 0;
+  width: 100%;
+  padding-top: 5px;
+  font-weight: 600;
+  height: 1rem;
+  
+}
+.activeCell:hover{
+   cursor: pointer;
+   background:#32353b;
+   color: #ffff;
+   border-radius: 0.2rem;
+   transform: scale(1.5);
+   transition: 0.5s;
+}

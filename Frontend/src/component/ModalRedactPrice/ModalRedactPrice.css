@@ -1,0 +1,39 @@
+.fieldset{
+ border-radius: 10px;
+ padding: 1rem;
+ font-size: 18px;
+ flex-direction: column;
+ justify-content: space-between;
+ gap:2rem;
+
+}
+
+.WrapperFieldSet{
+   display: flex;
+}
+.GroupButtons{
+   display: flex;
+   flex-direction: column;
+}
+.infoPrice{
+   display: flex; 
+   gap: 2rem;
+   align-items: baseline;
+   margin: 1rem;
+}
+.itemInfo{
+   text-decoration: underline;
+   font-weight: 900;
+}
+.infoContainer{
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+   padding: 1rem;
+   text-align: center;
+   padding-right: 2rem;
+   width: 33%;
+}
+.infoContainer:not(:last-child){
+   border-right: 2px solid #fedfaa;
+}

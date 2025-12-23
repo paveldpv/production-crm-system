@@ -1,0 +1,63 @@
+.formCouterparty li {
+	display: grid;
+	grid-template-columns: 15% 600px;
+	padding-top: 15px;
+	align-items: center;
+	gap: 30px;
+	font-size: 18px;
+	word-wrap: break-word;
+	position: relative;
+}
+.formCouterparty li:last-child span {
+	width: 36px;
+}
+.control span {
+	cursor: pointer;
+	padding: 5px;
+}
+.control span:hover {
+	border: 2px solid #fedfaa;
+	border-radius: 5px;
+	font-size: 22px;
+}
+.price {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	padding-top: 1rem;
+	gap: 2rem;
+}
+.price:last-child:hover {
+	text-decoration: none;
+}
+.price a:hover {
+	text-decoration: underline;
+}
+.tableChange span {
+	/* display: flex;   
+   justify-content:space-evenly;
+   align-items: baseline; */
+}
+.tableChange {
+	margin-top: 0.5rem;
+	border: #fedfaa 0.2rem solid;
+	border-radius: 0.5rem;
+	padding-bottom: 0.6rem;
+}
+.tableChange_eventPanel {
+	display: flex;
+	gap: 1rem;
+	justify-content: space-between;
+}
+.tableChange_eventPanel div {
+	padding: 0.5rem;
+	border: #fedfaa dashed 0.2rem;
+	border-radius: 0.2rem;
+	display: flex;
+}
+.tableChange_eventPanel span {
+	font-size: 0.5rem;
+	text-align: left;
+	line-height: 1rem;
+	text-wrap: pretty;
+}

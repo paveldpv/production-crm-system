@@ -1,0 +1,25 @@
+.DashRecentOrder:has(.MiniLoader) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.DashRecentOrder {
+  height: 85vh;
+}
+ul {
+  padding: 0;
+  margin: 0;
+}
+.ListRecentOrder {
+  font-size: 0.8rem;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  & ul {
+    border-bottom: solid 1px;
+  }
+  & .ListDate {
+    display: flex;
+  }
+}

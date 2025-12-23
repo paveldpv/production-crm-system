@@ -1,0 +1,92 @@
+.DashDeliveries:has(.MiniLoader) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.DashDeliveries {
+  height: 100%;
+  position: relative;
+}
+
+.DashDeliveries {
+  & .itemCarriers {
+    background: #32353b;
+    color: #fedfaa;
+    text-align: center;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 0.2fr 1fr;
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    position: relative;
+  }
+  & .no_carrier{
+    background: #32353b;
+    color: #fedfaa;
+    text-align: center;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 0.2fr 1fr;
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    padding: 1rem;
+    border-radius: 0.3rem;
+   cursor: not-allowed;
+    & .material-icons{
+      cursor: not-allowed;
+    }
+  }
+  & .itemCarriers::after {
+    position: absolute;
+    content: attr(data-amount-deliver);
+    
+    left: 90%;
+    top: -25%;
+    font-size: 1rem;
+    background: #c62828;
+    padding: 1rem;
+    border-radius: 50%;
+    width: 1rem;
+    height: 1rem;
+    opacity: 0.9;
+  }
+}
+.cardsCarrier {
+  padding-top: 1rem;
+  padding-left: 2rem;
+  padding-bottom: 1rem;
+  position: absolute;
+  overflow-x: auto;
+  right: 105%;
+  top: -5%;  
+  width: 27.5rem;
+  
+  color: #fedfaa;
+  background: #32353b;
+  font-size: 1rem;
+  opacity: 0.95;
+  text-align: center;
+  border-radius: 1rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+  transition: all  1s;
+  
+  display: flex;
+  &::-webkit-scrollbar{
+    width: 0;
+  }
+  & .delivery {
+    border: #fedfaa solid 1px;
+    text-overflow: clip;
+    width: 25rem;
+    height: fit-content;
+  }
+}
+.manyCarrier{
+  width: 55rem;
+  max-height: 85vh;
+}

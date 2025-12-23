@@ -1,0 +1,19 @@
+# Backend
+Backend/node_modules/
+Backend/.env
+
+# Frontend
+Frontend/node_modules/
+Frontend/build/
+Frontend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+ehthumbs.db
+[Tt]humbs.db
+Desktop.ini

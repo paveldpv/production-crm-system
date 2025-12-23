@@ -1,0 +1,29 @@
+.ListDataEmployeeCalendar {
+  position: absolute;
+  right: 110%;
+  top: 30%;
+  max-height: 40vh;
+  width: 100%;
+  color: #fedfaa;
+  background: #32353b;
+  font-size: 1rem;
+  opacity: 0.8;
+  padding: 0.2rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  
+  & ul:not(:last-child) {
+    border-bottom: #fedfaa solid 0.1rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    & li{
+      text-overflow: clip;
+      overflow: hidden;
+    }
+  }
+}

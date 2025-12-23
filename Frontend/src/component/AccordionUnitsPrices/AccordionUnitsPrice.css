@@ -1,0 +1,9 @@
+.flickerText{
+   animation: blink 0.8s infinite;
+   color: #3deb4a;
+}
+
+@keyframes blink{
+   from{opacity: 0;}
+   to{opacity: 1;}
+}

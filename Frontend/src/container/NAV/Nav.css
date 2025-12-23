@@ -1,0 +1,90 @@
+.navlink a {
+   text-decoration: none;
+   color:#fedfaa 
+    /* Убираем подчёркивание */
+  } 
+ 
+.navlink{
+   color: #fedfaa;
+   font-size: 20px;
+   text-align: center;
+   height: 50px;
+   line-height: 50px;  
+   white-space: nowrap;
+   overflow: hidden;
+   text-overflow: ellipsis;
+  
+}
+.navlink:hover{
+   text-decoration: underline;
+   
+}
+.navigator{
+   padding-top: 20px;
+   position: relative;
+}
+
+
+.active:has(.navText){
+   background-color: #ffffff;   
+   display: block;
+   height: 50px;
+   border-top-left-radius: 25px;
+   border-bottom-left-radius: 25px;
+   position: relative;
+   
+}
+a .active::before:has(.navText){
+   content: " ";
+   position: absolute;   
+   right: 0;
+   top: -20px;
+   width: 20px;
+   height: 20px;
+   background-color: transparent;
+   border-bottom-right-radius: 20px;
+   box-shadow: 7.5px 7.5px 0 7.5px #ffffff;
+   z-index:1000;
+}
+a.active::after:has(.navText){
+   content: "";
+   position: absolute;
+   right: 0;
+   bottom: -20px;
+   width: 20px;
+   height: 20px;
+   background-color: transparent;
+   border-top-right-radius: 20px;
+   box-shadow: 7.5px -7.5px 0 7.5px #ffffff;
+   z-index:1000;
+}
+.navtext {
+   white-space: nowrap;
+   overflow: hidden;
+   text-overflow: ellipsis;
+}
+
+
+
+.active span {
+   color: #32353b;
+   font-weight: bold;
+}
+.navigator::after{
+   content: "РСПК";
+   display: block;
+   background-color:#32353b;
+   position: absolute;
+   font-size: 35px;
+   font-weight: bolder;
+   top: -100px;
+   color:#fedfaa ;
+   text-align: center;
+   padding-top: 15px;
+   height: 85px;
+   width: 100%;
+   border-top-left-radius: 35px;
+   border-top-right-radius: 35px;
+   
+   
+}

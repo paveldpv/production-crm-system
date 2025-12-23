@@ -1,0 +1,78 @@
+.DashBirthdayMonth {
+  max-height: 40vh;
+  position: relative;
+  & h5 {
+    text-align: center;
+    padding: 0 0;
+    margin: 0.5rem 0;
+    border-bottom: #32353b solid 1px;
+    user-select: none;
+  }
+}
+.DashBirthdayMonth:has(.MiniLoader) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.DashBirthdayMonth ul {
+  /* margin: 0; */
+  /* padding: 0; */
+  list-style: none;
+}
+
+.containerWeekDay {
+  user-select: none;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 0.1rem;
+  grid-row-gap: 0px;
+  padding: 0;
+  padding-bottom: 1rem;
+  border-bottom: #32353b 0.2rem solid;
+  & li {
+    text-align: center;
+    padding: 0.2rem;
+    border: solid 0.1rem #32353b;
+    border-radius: 0.2rem;
+  }
+}
+.weekend {
+  background: #2e7d32;
+  color: bisque;
+}
+.containerNumberDay {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-column-gap: 0.1rem;
+  grid-row-gap: 0px;
+  padding: 0;
+  & .birthday{    
+    font-weight: bold;
+    border: #32353b dashed 2px;
+  }
+  & .currentDay:has(.birthday){
+    border: dashed 0.2rem #c62828;
+  }
+  
+  & li {
+    text-align: center;
+    padding: 0.5rem;
+    cursor: help;
+    
+  }
+  & .currentDay {
+    border: solid 0.2rem #c62828;
+  }
+  & .prevMonth {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  
+}
+
+.currentDay.birthday{
+  border: dashed 0.2rem #c62828;
+}
